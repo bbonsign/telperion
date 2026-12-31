@@ -82,9 +82,6 @@ modules:
         install:
           - org.mozilla.firefox
           # - app.zen_browser.zen
-        remove:
-          - org.gnome.Loupe
-          - org.gnome.eog
 
   - type: bling
     install:
